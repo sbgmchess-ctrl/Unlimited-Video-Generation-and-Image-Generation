@@ -1,6 +1,6 @@
 # Unlimited Video, Audio & Image Generation Studio
 
-[![Open In Colab](https://colab.research.google.com/github/sbgmchess-ctrl/Unlimited-Video-Generation-and-Image-Generation/blob/main/run.ipynb)
+**[Open in Google Colab](https://colab.research.google.com/github/sbgmchess-ctrl/Unlimited-Video-Generation-and-Image-Generation/blob/main/run.ipynb)**
 
 A self-contained Gradio web studio built with Hugging Face `diffusers` for generating AI videos with synchronized audio tracks and high-resolution images on a free Google Colab T4 GPU (15 GB VRAM).
 
@@ -20,7 +20,7 @@ A self-contained Gradio web studio built with Hugging Face `diffusers` for gener
 
 ## Quick Start (Google Colab)
 
-1. Tap the **Open In Colab** badge at the top of this page.
+1. Tap **[Open in Google Colab](https://colab.research.google.com/github/sbgmchess-ctrl/Unlimited-Video-Generation-and-Image-Generation/blob/main/run.ipynb)** above.
 2. Go to **Runtime → Change runtime type** and verify **T4 GPU** is selected.
 3. Tap **Runtime → Run all** to automatically clone this repository, install dependencies, and launch the Gradio interface.
 4. Open the public **`https://....gradio.live`** link printed in the output of the second cell.
