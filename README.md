@@ -1,3 +1,5 @@
+# Unlimited Video, Audio & Image Generation Studio
+
 [![Open In Colab](https://colab.research.google.com/github/sbgmchess-ctrl/Unlimited-Video-Generation-and-Image-Generation/blob/main/run.ipynb)
 
 A self-contained Gradio web studio built with Hugging Face `diffusers` for generating AI videos with synchronized audio tracks and high-resolution images on a free Google Colab T4 GPU (15 GB VRAM).
