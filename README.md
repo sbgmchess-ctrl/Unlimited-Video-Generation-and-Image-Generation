@@ -2,9 +2,7 @@
 
 Generate AI videos (**Wan 2.2** & **LTX-Video**) and images (**SDXL Turbo**) for free on any phone using Google Colab's free T4 GPU.
 
-<a href="https://google.com" target="_blank">
-  <img src="https://google.com" alt="Open In Colab"/>
-</a>
+[![Open In Colab](https:// https://google.com)](https:// https://google.com)
 
 ### How to use on any phone:
 1. Tap the **Open in Colab** button above.
